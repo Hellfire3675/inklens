@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+web/model.json -diff
+web/results.json -diff
