@@ -1,5 +1,5 @@
 import { createNetwork } from './network.mjs';
-import { examples, normalize } from './ink.mjs';
+import { examples, normalize } from './ink.mjs?v=2';
 import { renderReport } from './report.mjs';
 
 const $ = id => document.getElementById(id);
