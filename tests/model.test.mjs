@@ -8,6 +8,12 @@ const read = name => JSON.parse(readFileSync(new URL('../web/' + name + '.json',
 const model = read('model');
 const result = read('results');
 const net = createNetwork(model);
+test('controls and SVG symbols have unique IDs and all icons resolve', () => {
+  const page = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  const ids = [...page.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
+  assert.equal(new Set(ids).size, ids.length);
+  for (const [, icon] of page.matchAll(/<use href="#([^"]+)"/g)) assert.ok(ids.includes(icon));
+});
 const x = Float32Array.from(decode(result.errors[0].pixels), v => v / 255);
 
 test('invalid inputs and model shapes are rejected', () => {

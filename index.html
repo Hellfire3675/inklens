@@ -14,8 +14,8 @@
     <symbol id="pencil" viewBox="0 0 24 24"><path d="m15 5 4 4M4 15 16 3a2 2 0 0 1 3 0l2 2a2 2 0 0 1 0 3L9 20l-6 1z"/></symbol>
     <symbol id="chart" viewBox="0 0 24 24"><path d="M4 3v17h17M9 15v-4m5 4V5m5 10V8"/></symbol>
     <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-    <symbol id="undo" viewBox="0 0 24 24"><path d="M4 10h10a6 6 0 0 1 0 12H9M9 4l-6 6 6 6" transform="translate(0 -1)"/></symbol>
-    <symbol id="clear" viewBox="0 0 24 24"><path d="m4 17 5 4h4L22 11 14 3 3 14Z M7 10l8 8m-6 3h12"/></symbol>
+    <symbol id="undo-icon" viewBox="0 0 24 24"><path d="M4 10h10a6 6 0 0 1 0 12H9M9 4l-6 6 6 6" transform="translate(0 -1)"/></symbol>
+    <symbol id="clear-icon" viewBox="0 0 24 24"><path d="m4 17 5 4h4L22 11 14 3 3 14Z M7 10l8 8m-6 3h12"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
     <symbol id="scan" viewBox="0 0 24 24"><path d="M3 9V5q0-2 2-2h4m6 0h4q2 0 2 2v4m0 6v4q0 2-2 2h-4m-6 0H5q-2 0-2-2v-4M3 12h18"/></symbol>
     <symbol id="chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3m-6 14v3m6-3v3M2 9h3m-3 6h3m14 0h3m-3-6h3M10 10h4v4h-4z"/></symbol>
@@ -41,8 +41,8 @@
         <section class="draw">
           <div class="pad">
             <div class="tools"><h2><svg><use href="#pencil"/></svg>Drawing pad</h2>
-              <button id="undo" disabled><svg><use href="#undo"/></svg>Undo</button>
-              <button id="clear"><svg><use href="#clear"/></svg>Clear</button></div>
+              <button id="undo" disabled><svg><use href="#undo-icon"/></svg>Undo</button>
+              <button id="clear"><svg><use href="#clear-icon"/></svg>Clear</button></div>
             <div class="surface"><canvas id="ink" aria-label="Draw a digit with a finger or pointer. Keyboard users can choose an example below."></canvas></div>
             <div class="hint" id="hint">Draw here to replace the example</div>
           </div>

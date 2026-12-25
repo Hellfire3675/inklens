@@ -137,6 +137,8 @@ td button:hover,td button.selected{outline:2px solid var(--purple)}
   #stats{grid-template-columns:1fr 1fr;gap:10px}
   .stat{padding:14px}
   .stat strong{font-size:24px}
+  table{min-width:295px;border-spacing:2px;font-size:10px}
+  td button{font-size:11px}
   .inside .row{align-items:start;flex-direction:column}
   #layers{gap:2%}
   #layers svg{width:12px}
